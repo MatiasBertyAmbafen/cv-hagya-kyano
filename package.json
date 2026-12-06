@@ -1,0 +1,24 @@
+{
+  "name": "cv-hagya-kyano-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Website resmi & Sistem Informasi Manajemen Perusahaan CV HAGYA KYANO — Kontraktor & Leveransir (statis + Supabase).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "kontraktor",
+    "leveransir",
+    "gedung-pendidikan",
+    "supabase",
+    "website-perusahaan"
+  ],
+  "license": "UNLICENSED"
+}
